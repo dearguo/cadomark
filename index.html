@@ -12,7 +12,7 @@
   main { max-width:720px; margin:0 auto; padding:56px 24px 80px; }
   .brand { display:flex; align-items:center; gap:12px; margin-bottom:8px; }
   .brand b { font-size:22px; letter-spacing:.3px; }
-  .dot { width:26px; height:26px; border-radius:7px; background:var(--red); }
+  .brand svg { width:30px; height:30px; display:block; }
   h1 { font-size:26px; margin:28px 0 4px; }
   h2 { font-size:18px; margin:36px 0 8px; color:var(--red); }
   .upd { color:var(--mut); font-size:14px; }
@@ -26,7 +26,16 @@
 </head>
 <body>
 <main>
-  <div class="brand"><span class="dot"></span><b>Cadomark</b></div>
+  <div class="brand">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="126 126 1002 1002" role="img" aria-label="Cadomark">
+      <rect x="126" y="126" width="1002" height="1002" rx="200" fill="#AC2217"/>
+      <g fill="#F8EFDF">
+        <path d="M306 292L860 388C931 400 981 457 981 534V950C981 971 970 988 954 995C944 999 935 992 935 982V543C935 492 902 449 851 439L295 344C280 341 271 328 274 314C277 300 291 290 306 292Z"/>
+        <path d="M326 384L835 470C870 476 893 498 901 529C905 542 894 548 886 541C874 528 858 522 842 518L317 431C303 429 295 417 298 403C301 390 313 382 326 384Z"/>
+        <path d="M607 514.25L847 555V724C847 738 834 744 823 735L737 665Q727 657 717 665L631 735C620 744 607 738 607 724Z"/>
+      </g>
+    </svg>
+    <b>Cadomark</b></div>
   <p class="upd">最後更新 Last updated: 2026-12-09</p>
 
   <h1>隱私權政策</h1>
